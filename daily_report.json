@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-12T03:45:02Z",
+  "timestamp": "2026-12-15T07:57:44Z",
   "api_request_limited": true,
   "macro_context": {
     "market_regime": "Algorithmic Fallback Mode (API Quota Safeguard Active)",
-    "volatility_index_vix": 23.25,
+    "volatility_index_vix": 24.61,
     "liquidity_condition": "Stable / Data-Driven",
     "cognitive_bias_alert": "API rate-limit reached; relying on raw exchange metrics."
   },
@@ -11,285 +11,285 @@
     {
       "sector": "Information Technology",
       "etf_ticker": "XLK",
-      "price": 156.07,
-      "1d_change_pct": 1.21,
-      "5d_change_pct": -0.74
+      "price": 153.19,
+      "1d_change_pct": -1.85,
+      "5d_change_pct": -3.99
     },
     {
       "sector": "Communication Services",
       "etf_ticker": "XLC",
-      "price": 110.98,
-      "1d_change_pct": 1.32,
-      "5d_change_pct": 0.97
+      "price": 108.85,
+      "1d_change_pct": -1.92,
+      "5d_change_pct": -2.61
     },
     {
       "sector": "Financials",
       "etf_ticker": "XLF",
-      "price": 54.31,
-      "1d_change_pct": -0.66,
-      "5d_change_pct": -3.45
+      "price": 53.66,
+      "1d_change_pct": -1.2,
+      "5d_change_pct": -4.81
     },
     {
       "sector": "Healthcare",
       "etf_ticker": "XLV",
-      "price": 179.46,
-      "1d_change_pct": -0.1,
-      "5d_change_pct": -3.17
+      "price": 178.4,
+      "1d_change_pct": -0.59,
+      "5d_change_pct": -3.62
     },
     {
       "sector": "Consumer Discretionary",
       "etf_ticker": "XLY",
-      "price": 115.27,
-      "1d_change_pct": 0.8,
-      "5d_change_pct": -1.76
+      "price": 115.43,
+      "1d_change_pct": 0.14,
+      "5d_change_pct": -1.5
     },
     {
       "sector": "Consumer Staples",
       "etf_ticker": "XLP",
-      "price": 89.28,
-      "1d_change_pct": -0.7,
-      "5d_change_pct": -3.43
+      "price": 89.05,
+      "1d_change_pct": -0.26,
+      "5d_change_pct": -3.19
     },
     {
       "sector": "Energy",
       "etf_ticker": "XLE",
-      "price": 58.82,
-      "1d_change_pct": -4.81,
-      "5d_change_pct": -5.87
+      "price": 58.28,
+      "1d_change_pct": -0.92,
+      "5d_change_pct": -6.99
     },
     {
       "sector": "Industrials",
       "etf_ticker": "XLI",
-      "price": 163.53,
-      "1d_change_pct": 0.66,
-      "5d_change_pct": -2.03
+      "price": 162.15,
+      "1d_change_pct": -0.84,
+      "5d_change_pct": -2.77
     },
     {
       "sector": "Materials",
       "etf_ticker": "XLB",
-      "price": 49.86,
-      "1d_change_pct": 0.22,
-      "5d_change_pct": -3.6
+      "price": 49.1,
+      "1d_change_pct": -1.52,
+      "5d_change_pct": -3.97
     },
     {
       "sector": "Utilities",
       "etf_ticker": "XLU",
-      "price": 41.81,
-      "1d_change_pct": -2.5,
-      "5d_change_pct": -5.32
+      "price": 42.15,
+      "1d_change_pct": 0.81,
+      "5d_change_pct": -3.59
     },
     {
       "sector": "Real Estate",
       "etf_ticker": "XLRE",
-      "price": 43.57,
-      "1d_change_pct": 0.46,
-      "5d_change_pct": -1.4
+      "price": 43.54,
+      "1d_change_pct": -0.07,
+      "5d_change_pct": -1.2
     },
     {
       "sector": "Digital Assets",
       "etf_ticker": "IBIT",
-      "price": 26.28,
-      "1d_change_pct": -1.78,
-      "5d_change_pct": -2.52
+      "price": 26.3,
+      "1d_change_pct": 0.08,
+      "5d_change_pct": -2.05
     }
   ],
   "recommendations": {
     "day_trading": {
-      "AVGO": {
-        "current_price": 352.0,
+      "BA": {
+        "current_price": 151.68,
         "overnight_gap_pct": 0.34,
-        "prior_1d_change_pct": 8.72,
-        "relative_volume_rvol": 1.89,
-        "atr_14d": 14.43,
+        "prior_1d_change_pct": -5.44,
+        "relative_volume_rvol": 2.7,
+        "atr_14d": 4.54,
         "calculated_levels": {
-          "entry": 352.0,
-          "stop_loss": 344.79,
-          "target_1_2R": 366.42,
-          "target_2_3R": 373.63
+          "entry": 151.68,
+          "stop_loss": 149.41,
+          "target_1_2R": 156.22,
+          "target_2_3R": 158.49
+        }
+      },
+      "ORCL": {
+        "current_price": 99.95,
+        "overnight_gap_pct": 1.37,
+        "prior_1d_change_pct": 1.46,
+        "relative_volume_rvol": 2.18,
+        "atr_14d": 4.69,
+        "calculated_levels": {
+          "entry": 99.95,
+          "stop_loss": 97.61,
+          "target_1_2R": 104.63,
+          "target_2_3R": 106.97
+        }
+      },
+      "CEG": {
+        "current_price": 237.0,
+        "overnight_gap_pct": 0.55,
+        "prior_1d_change_pct": 4.32,
+        "relative_volume_rvol": 1.52,
+        "atr_14d": 9.58,
+        "calculated_levels": {
+          "entry": 237.0,
+          "stop_loss": 232.21,
+          "target_1_2R": 246.58,
+          "target_2_3R": 251.37
         }
       },
       "MARA": {
-        "current_price": 4.7,
-        "overnight_gap_pct": 1.29,
-        "prior_1d_change_pct": -8.66,
-        "relative_volume_rvol": 1.05,
-        "atr_14d": 0.55,
+        "current_price": 4.38,
+        "overnight_gap_pct": -0.0,
+        "prior_1d_change_pct": -5.6,
+        "relative_volume_rvol": 1.06,
+        "atr_14d": 0.53,
         "calculated_levels": {
-          "entry": 4.7,
-          "stop_loss": 4.43,
-          "target_1_2R": 5.24,
-          "target_2_3R": 5.51
+          "entry": 4.38,
+          "stop_loss": 4.12,
+          "target_1_2R": 4.9,
+          "target_2_3R": 5.16
         }
       },
-      "COP": {
-        "current_price": 129.5,
-        "overnight_gap_pct": 0.88,
-        "prior_1d_change_pct": -5.05,
-        "relative_volume_rvol": 1.56,
-        "atr_14d": 2.76,
+      "TSLA": {
+        "current_price": 363.3,
+        "overnight_gap_pct": 0.2,
+        "prior_1d_change_pct": 3.84,
+        "relative_volume_rvol": 1.25,
+        "atr_14d": 15.2,
         "calculated_levels": {
-          "entry": 129.5,
-          "stop_loss": 128.12,
-          "target_1_2R": 132.26,
-          "target_2_3R": 133.64
-        }
-      },
-      "RIOT": {
-        "current_price": 16.68,
-        "overnight_gap_pct": 1.28,
-        "prior_1d_change_pct": -7.52,
-        "relative_volume_rvol": 1.01,
-        "atr_14d": 1.44,
-        "calculated_levels": {
-          "entry": 16.68,
-          "stop_loss": 15.96,
-          "target_1_2R": 18.12,
-          "target_2_3R": 18.84
-        }
-      },
-      "SLB": {
-        "current_price": 44.39,
-        "overnight_gap_pct": 0.63,
-        "prior_1d_change_pct": -5.3,
-        "relative_volume_rvol": 1.53,
-        "atr_14d": 1.39,
-        "calculated_levels": {
-          "entry": 44.39,
-          "stop_loss": 43.7,
-          "target_1_2R": 45.77,
-          "target_2_3R": 46.46
+          "entry": 363.3,
+          "stop_loss": 355.7,
+          "target_1_2R": 378.5,
+          "target_2_3R": 386.1
         }
       },
       "META": {
-        "current_price": 689.5,
-        "overnight_gap_pct": 0.31,
-        "prior_1d_change_pct": 5.85,
-        "relative_volume_rvol": 1.52,
-        "atr_14d": 22.47,
+        "current_price": 662.0,
+        "overnight_gap_pct": 0.43,
+        "prior_1d_change_pct": -4.03,
+        "relative_volume_rvol": 1.07,
+        "atr_14d": 23.37,
         "calculated_levels": {
-          "entry": 689.5,
-          "stop_loss": 678.27,
-          "target_1_2R": 711.96,
-          "target_2_3R": 723.19
+          "entry": 662.0,
+          "stop_loss": 650.32,
+          "target_1_2R": 685.36,
+          "target_2_3R": 697.04
         }
       }
     },
     "swing_trading": {
+      "MARA": {
+        "current_price": 4.38,
+        "prior_1d_change_pct": -5.6,
+        "relative_volume_rvol": 1.06,
+        "30d_high": 6.97,
+        "30d_low": 4.23,
+        "calculated_levels": {
+          "entry": 4.38,
+          "stop_loss": 3.59,
+          "target_1_2R": 5.96,
+          "target_2_3R": 6.75,
+          "risk_reward_ratio": "2.0:1 to 3.0:1"
+        }
+      },
+      "NFLX": {
+        "current_price": 59.35,
+        "prior_1d_change_pct": -4.01,
+        "relative_volume_rvol": 1.21,
+        "30d_high": 62.98,
+        "30d_low": 56.56,
+        "calculated_levels": {
+          "entry": 59.35,
+          "stop_loss": 56.29,
+          "target_1_2R": 65.47,
+          "target_2_3R": 68.53,
+          "risk_reward_ratio": "2.0:1 to 3.0:1"
+        }
+      },
+      "TSLA": {
+        "current_price": 363.3,
+        "prior_1d_change_pct": 3.84,
+        "relative_volume_rvol": 1.25,
+        "30d_high": 430.5,
+        "30d_low": 343.6,
+        "calculated_levels": {
+          "entry": 363.3,
+          "stop_loss": 340.5,
+          "target_1_2R": 408.9,
+          "target_2_3R": 431.7,
+          "risk_reward_ratio": "2.0:1 to 3.0:1"
+        }
+      },
       "META": {
-        "current_price": 689.5,
-        "prior_1d_change_pct": 5.85,
-        "relative_volume_rvol": 1.52,
-        "30d_high": 688.0,
-        "30d_low": 558.68,
+        "current_price": 662.0,
+        "prior_1d_change_pct": -4.03,
+        "relative_volume_rvol": 1.07,
+        "30d_high": 692.65,
+        "30d_low": 558.25,
         "calculated_levels": {
-          "entry": 689.5,
-          "stop_loss": 655.8,
-          "target_1_2R": 756.9,
-          "target_2_3R": 790.6,
+          "entry": 662.0,
+          "stop_loss": 626.95,
+          "target_1_2R": 732.1,
+          "target_2_3R": 767.15,
           "risk_reward_ratio": "2.0:1 to 3.0:1"
         }
       },
-      "SLB": {
-        "current_price": 44.39,
-        "prior_1d_change_pct": -5.3,
+      "FCX": {
+        "current_price": 48.98,
+        "prior_1d_change_pct": -4.43,
+        "relative_volume_rvol": 0.9,
+        "30d_high": 57.62,
+        "30d_low": 45.39,
+        "calculated_levels": {
+          "entry": 48.98,
+          "stop_loss": 46.35,
+          "target_1_2R": 54.24,
+          "target_2_3R": 56.87,
+          "risk_reward_ratio": "2.0:1 to 3.0:1"
+        }
+      },
+      "COP": {
+        "current_price": 125.54,
+        "prior_1d_change_pct": -2.41,
         "relative_volume_rvol": 1.53,
-        "30d_high": 51.38,
-        "30d_low": 44.01,
+        "30d_high": 143.55,
+        "30d_low": 125.25,
         "calculated_levels": {
-          "entry": 44.39,
-          "stop_loss": 42.31,
-          "target_1_2R": 48.55,
-          "target_2_3R": 50.63,
-          "risk_reward_ratio": "2.0:1 to 3.0:1"
-        }
-      },
-      "CVX": {
-        "current_price": 199.28,
-        "prior_1d_change_pct": -5.53,
-        "relative_volume_rvol": 1.4,
-        "30d_high": 218.22,
-        "30d_low": 198.08,
-        "calculated_levels": {
-          "entry": 199.28,
-          "stop_loss": 194.0,
-          "target_1_2R": 209.81,
-          "target_2_3R": 215.09,
-          "risk_reward_ratio": "2.0:1 to 3.0:1"
-        }
-      },
-      "RIOT": {
-        "current_price": 16.68,
-        "prior_1d_change_pct": -7.52,
-        "relative_volume_rvol": 1.01,
-        "30d_high": 21.07,
-        "30d_low": 14.89,
-        "calculated_levels": {
-          "entry": 16.68,
-          "stop_loss": 14.52,
-          "target_1_2R": 21.0,
-          "target_2_3R": 23.16,
-          "risk_reward_ratio": "2.0:1 to 3.0:1"
-        }
-      },
-      "XOM": {
-        "current_price": 153.27,
-        "prior_1d_change_pct": -5.26,
-        "relative_volume_rvol": 1.39,
-        "30d_high": 170.63,
-        "30d_low": 152.26,
-        "calculated_levels": {
-          "entry": 153.27,
-          "stop_loss": 149.4,
-          "target_1_2R": 161.01,
-          "target_2_3R": 164.88,
-          "risk_reward_ratio": "2.0:1 to 3.0:1"
-        }
-      },
-      "VST": {
-        "current_price": 126.1,
-        "prior_1d_change_pct": -4.69,
-        "relative_volume_rvol": 1.53,
-        "30d_high": 138.29,
-        "30d_low": 114.85,
-        "calculated_levels": {
-          "entry": 126.1,
-          "stop_loss": 118.45,
-          "target_1_2R": 141.4,
-          "target_2_3R": 149.05,
+          "entry": 125.54,
+          "stop_loss": 121.37,
+          "target_1_2R": 133.88,
+          "target_2_3R": 138.05,
           "risk_reward_ratio": "2.0:1 to 3.0:1"
         }
       }
     },
     "long_term_investing": {
-      "COST": {
-        "current_price": 1048.88,
-        "30d_low": 1048.02,
-        "30d_high": 1118.45,
-        "distance_above_30d_low_pct": 0.08
+      "MSFT": {
+        "current_price": 428.19,
+        "30d_low": 427.95,
+        "30d_high": 526.93,
+        "distance_above_30d_low_pct": 0.06
       },
       "BRK-B": {
-        "current_price": 560.72,
+        "current_price": 561.38,
         "30d_low": 559.62,
-        "30d_high": 596.92,
-        "distance_above_30d_low_pct": 0.2
-      },
-      "JPM": {
-        "current_price": 302.9,
-        "30d_low": 301.0,
-        "30d_high": 347.2,
-        "distance_above_30d_low_pct": 0.63
-      },
-      "MSFT": {
-        "current_price": 439.91,
-        "30d_low": 435.7,
-        "30d_high": 528.64,
-        "distance_above_30d_low_pct": 0.97
+        "30d_high": 595.83,
+        "distance_above_30d_low_pct": 0.31
       },
       "LIN": {
-        "current_price": 504.56,
+        "current_price": 500.69,
         "30d_low": 498.73,
         "30d_high": 532.9,
-        "distance_above_30d_low_pct": 1.17
+        "distance_above_30d_low_pct": 0.39
+      },
+      "JPM": {
+        "current_price": 294.09,
+        "30d_low": 292.86,
+        "30d_high": 346.52,
+        "distance_above_30d_low_pct": 0.42
+      },
+      "COST": {
+        "current_price": 1036.56,
+        "30d_low": 1031.0,
+        "30d_high": 1118.45,
+        "distance_above_30d_low_pct": 0.54
       }
     }
   }
