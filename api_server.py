@@ -263,18 +263,31 @@ try:
         except Exception as api_err:
             if "429" in str(api_err) and attempt < 2:
                 time.sleep(20)
-            else:
-                print(f"API Quota hit ({api_err}). Switching to structural fallback report...")
+                     elif attempt == 2:
+                # Last try: backup model alias before structural fallback
+                try:
+                    backup = genai.GenerativeModel(
+                        model_name="gemini-flash-lite-latest",
+                        generation_config={"response_mime_type": "application/json"}
+                    )
+                    response = backup.generate_content(prompt)
+                    response_text = response.text
+                    api_limited_flag = False
+                    break
+                except Exception as backup_err:
+                    api_err = backup_err
+                print(f"API failure ({api_err}). Switching to structural fallback report...")
                 api_limited_flag = True
                 fallback_data = {
                     "timestamp": market_reality["timestamp_utc"],
-                    "api_request_limited": True,  # Explicit JSON flag
+                     "api_request_limited": True,  # Explicit JSON flag
+                    "fallback_reason": f"{type(api_err).__name__}: {api_err}"[:300],
+                    "model_attempted": "gemini-3.5-flash-lite",
                     "macro_context": {
                         "market_regime": "Algorithmic Fallback Mode (API Quota Safeguard Active)",
                         "volatility_index_vix": market_reality["vix"],
                         "liquidity_condition": "Stable / Data-Driven",
-                        "cognitive_bias_alert": "API rate-limit reached; relying on raw exchange metrics."
-                    },
+                        "cognitive_bias_alert": "Gemini call failed; see fallback_reason. Relying on raw exchange metrics."                    },
                     "sector_health_scan": market_reality["sectors"],
                     "recommendations": {
                         "day_trading": market_reality["day_trade_candidates"],
