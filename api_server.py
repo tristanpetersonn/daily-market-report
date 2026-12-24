@@ -263,7 +263,7 @@ try:
         except Exception as api_err:
             if "429" in str(api_err) and attempt < 2:
                 time.sleep(20)
-                     elif attempt == 2:
+            elif attempt == 2:
                 # Last try: backup model alias before structural fallback
                 try:
                     backup = genai.GenerativeModel(
