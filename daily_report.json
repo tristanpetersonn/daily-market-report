@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-24T21:43:50Z",
+  "timestamp": "2026-12-25T17:23:58Z",
   "macro_context": {
     "market_regime": "Low Volatility Expansion",
     "volatility_index_vix": 14.82,
-    "liquidity_condition": "Stable",
-    "cognitive_bias_alert": "Recency bias during holiday low-volume drift; verify rvol constraints before committing outsized capital."
+    "liquidity_condition": "Robust and Stable",
+    "cognitive_bias_alert": "Guard against confirmation bias in chasing extended crypto-adjacent assets; maintain objective execution discipline."
   },
   "sector_health_scan": [
     {
@@ -14,7 +14,7 @@
       "1d_change_pct": 0.45,
       "5d_change_pct": -0.27,
       "relative_strength": "Neutral",
-      "momentum_score_100": 52,
+      "momentum_score_100": 52.0,
       "flow_direction": "Selective Rotation"
     },
     {
@@ -24,7 +24,7 @@
       "1d_change_pct": 1.21,
       "5d_change_pct": 3.88,
       "relative_strength": "Bullish Outperformer",
-      "momentum_score_100": 84,
+      "momentum_score_100": 78.0,
       "flow_direction": "Institutional Inflow"
     },
     {
@@ -34,7 +34,7 @@
       "1d_change_pct": 1.04,
       "5d_change_pct": 2.57,
       "relative_strength": "Bullish",
-      "momentum_score_100": 71,
+      "momentum_score_100": 68.0,
       "flow_direction": "Institutional Inflow"
     },
     {
@@ -44,7 +44,7 @@
       "1d_change_pct": 0.96,
       "5d_change_pct": 2.34,
       "relative_strength": "Bullish",
-      "momentum_score_100": 68,
+      "momentum_score_100": 65.0,
       "flow_direction": "Institutional Inflow"
     },
     {
@@ -54,7 +54,7 @@
       "1d_change_pct": 0.52,
       "5d_change_pct": 1.37,
       "relative_strength": "Neutral",
-      "momentum_score_100": 58,
+      "momentum_score_100": 58.0,
       "flow_direction": "Selective Rotation"
     },
     {
@@ -64,7 +64,7 @@
       "1d_change_pct": 0.72,
       "5d_change_pct": 0.86,
       "relative_strength": "Neutral",
-      "momentum_score_100": 55,
+      "momentum_score_100": 55.0,
       "flow_direction": "Selective Rotation"
     },
     {
@@ -74,7 +74,7 @@
       "1d_change_pct": 0.88,
       "5d_change_pct": 4.07,
       "relative_strength": "Bullish Outperformer",
-      "momentum_score_100": 86,
+      "momentum_score_100": 82.0,
       "flow_direction": "Institutional Inflow"
     },
     {
@@ -84,7 +84,7 @@
       "1d_change_pct": 0.65,
       "5d_change_pct": 2.55,
       "relative_strength": "Bullish",
-      "momentum_score_100": 69,
+      "momentum_score_100": 67.0,
       "flow_direction": "Institutional Inflow"
     },
     {
@@ -94,7 +94,7 @@
       "1d_change_pct": 0.85,
       "5d_change_pct": 2.41,
       "relative_strength": "Bullish",
-      "momentum_score_100": 67,
+      "momentum_score_100": 64.0,
       "flow_direction": "Institutional Inflow"
     },
     {
@@ -104,7 +104,7 @@
       "1d_change_pct": 0.78,
       "5d_change_pct": 2.51,
       "relative_strength": "Bullish",
-      "momentum_score_100": 66,
+      "momentum_score_100": 63.0,
       "flow_direction": "Institutional Inflow"
     },
     {
@@ -114,7 +114,7 @@
       "1d_change_pct": 1.19,
       "5d_change_pct": 2.96,
       "relative_strength": "Bullish Outperformer",
-      "momentum_score_100": 75,
+      "momentum_score_100": 72.0,
       "flow_direction": "Institutional Inflow"
     },
     {
@@ -124,7 +124,7 @@
       "1d_change_pct": 5.36,
       "5d_change_pct": 8.83,
       "relative_strength": "Bullish Outperformer",
-      "momentum_score_100": 94,
+      "momentum_score_100": 95.0,
       "flow_direction": "Institutional Inflow"
     }
   ],
@@ -132,64 +132,64 @@
     "day_trading": [
       {
         "ticker": "MSTR",
-        "setup_type": "Gap Fade / Momentum Continuation",
-        "rationale": "High prior 1d change of 7.31% showing massive momentum, paired with a -1.71% overnight gap and moderate RVOL of 0.88 providing mean-reversion setup into pre-calculated 2:1 and 3:1 targets.",
-        "entry": 64.77,
-        "stop_loss": 62.87,
-        "target_1": 68.57,
-        "target_2": 70.47
+        "setup_type": "Gap-Down Reversal / High Beta Momentum",
+        "rationale": "Displays an overnight gap of -1.4% following a strong prior 1d change of 7.31% and an RVOL of 0.89, providing an ideal dip-buying window within a sustained high-momentum trend.",
+        "entry": 64.98,
+        "stop_loss": 63.08,
+        "target_1": 68.78,
+        "target_2": 70.68
       },
       {
         "ticker": "COIN",
-        "setup_type": "Pullback Dip Buy",
-        "rationale": "Prior 1d change of 3.55% establishes underlying strength, while a -0.86% overnight gap and 0.56 RVOL allow accumulation near support.",
-        "entry": 100.85,
-        "stop_loss": 98.15,
-        "target_1": 106.25,
-        "target_2": 108.95
+        "setup_type": "Intraday Mean Reversion",
+        "rationale": "Minor overnight gap of -0.87% after a robust prior 1d gain of 3.55%. Moderate RVOL of 0.56 indicates low friction entry points for continuation upside.",
+        "entry": 100.83,
+        "stop_loss": 98.13,
+        "target_1": 106.23,
+        "target_2": 108.93
       },
       {
         "ticker": "HOOD",
-        "setup_type": "Intraday Range Reversion",
-        "rationale": "Tight -0.44% overnight gap with a prior 1d change of 1.16% and 0.82 RVOL presents a clean risk-defined profile using standard ATR boundaries.",
-        "entry": 76.3,
-        "stop_loss": 74.66,
-        "target_1": 79.58,
-        "target_2": 81.22
+        "setup_type": "Opening Range Breakout",
+        "rationale": "Tight overnight gap of -0.39% with steady prior 1d change of 1.16% and an RVOL of 0.83, setting up a reliable compression breakout structure.",
+        "entry": 76.34,
+        "stop_loss": 74.7,
+        "target_1": 79.62,
+        "target_2": 81.26
       }
     ],
     "swing_trading": [
       {
         "ticker": "HOOD",
         "timeframe": "2 to 6 Weeks",
-        "setup_type": "Breakout Continuation",
-        "rationale": "Trading near 30d high of 79.26 (current price 76.3) with consistent 1.16% prior daily gains and 0.82 RVOL building base for continuation.",
-        "entry": 76.3,
-        "stop_loss": 71.37,
-        "target_1": 86.16,
-        "target_2": 91.09,
+        "setup_type": "Momentum Continuation Pullback",
+        "rationale": "Trading near the upper boundary of its 30d range (30d high 79.26, low 61.26) with supportive RVOL of 0.83, offering clear structural continuation room.",
+        "entry": 76.34,
+        "stop_loss": 71.41,
+        "target_1": 86.2,
+        "target_2": 91.13,
         "risk_reward_ratio": "2.0:1 to 3.0:1"
       },
       {
         "ticker": "CRM",
         "timeframe": "2 to 6 Weeks",
-        "setup_type": "Value Swing Rebound",
-        "rationale": "Positioned near 30d low of 152.72 with a prior 1d change of 1.87% and 0.36 RVOL indicating institutional accumulation at support levels.",
-        "entry": 156.35,
-        "stop_loss": 148.47,
-        "target_1": 172.11,
-        "target_2": 179.99,
+        "setup_type": "Base Rebuild and Value Swing",
+        "rationale": "Positioned near the lower bound of its 30d range (30d high 199.83, low 152.72) after a 1.87% prior day bounce. RVOL at 0.39 suggests a quiet accumulation phase.",
+        "entry": 156.29,
+        "stop_loss": 148.41,
+        "target_1": 172.05,
+        "target_2": 179.93,
         "risk_reward_ratio": "2.0:1 to 3.0:1"
       },
       {
         "ticker": "ARM",
         "timeframe": "2 to 6 Weeks",
-        "setup_type": "Trend Pullback Buy",
-        "rationale": "Pulled back after testing 30d high of 199.69 down to 183.60, absorbing the -1.5% prior 1d move with a 0.34 RVOL profile.",
-        "entry": 183.6,
-        "stop_loss": 170.7,
-        "target_1": 209.4,
-        "target_2": 222.3,
+        "setup_type": "Pullback to Support",
+        "rationale": "Consolidating cleanly within a 30d range of 143.55 to 199.69 following a minor -1.5% prior 1d retracement. RVOL 0.35 indicates low-volume institutional positioning.",
+        "entry": 184.25,
+        "stop_loss": 171.35,
+        "target_1": 210.05,
+        "target_2": 222.95,
         "risk_reward_ratio": "2.0:1 to 3.0:1"
       }
     ],
@@ -197,7 +197,7 @@
       {
         "ticker": "HD",
         "timeframe": "3 to 5+ Years",
-        "rationale": "Structural moat in home improvement retail, currently trading at an attractive 2.84% distance above its 30d low of 323.23.",
+        "rationale": "Trading just 2.84% above its 30d low (323.23), presenting an attractive value entry supported by an unassailable industry moat and market dominance.",
         "current_price": 332.4,
         "30d_low": 323.23,
         "30d_high": 363.36
@@ -205,7 +205,7 @@
       {
         "ticker": "PG",
         "timeframe": "3 to 5+ Years",
-        "rationale": "Defensive consumer staple giant with unmatched pricing power, sitting just 4.01% above its 30d low of 169.69.",
+        "rationale": "Attractive entry at only 4.01% above its 30d low (169.69). Exceptional pricing power and defensive consumer staple moat provide long-term capital preservation.",
         "current_price": 176.49,
         "30d_low": 169.69,
         "30d_high": 178.24
@@ -213,7 +213,7 @@
       {
         "ticker": "LLY",
         "timeframe": "3 to 5+ Years",
-        "rationale": "Global pharmaceutical leader with dominant intellectual property, pulling back to a 5.01% distance above its 30d low of 1285.35.",
+        "rationale": "Premier healthcare compounding machine offering a rare technical pullback sitting 5.01% above its 30d low (1285.35) backed by world-class pharmaceutical pipelines.",
         "current_price": 1349.81,
         "30d_low": 1285.35,
         "30d_high": 1451.26
