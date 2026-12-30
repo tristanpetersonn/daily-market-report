@@ -1,195 +1,195 @@
 {
-  "timestamp": "2026-12-29T18:17:46Z",
+  "timestamp": "2026-12-30T22:53:14Z",
   "macro_context": {
-    "market_regime": "Low Volatility Consolidation",
-    "volatility_index_vix": 15.83,
-    "liquidity_condition": "Moderate with selective defensive rotation",
-    "cognitive_bias_alert": "Watch out for recency bias during low RVOL pullback conditions"
+    "market_regime": "Risk-Off Consolidation",
+    "volatility_index_vix": 16.82,
+    "liquidity_condition": "Balanced with Sector Rotation",
+    "cognitive_bias_alert": "Avoid recency bias from overnight gaps; maintain strict adherence to predefined risk parameters."
   },
   "sector_health_scan": [
     {
       "sector": "Information Technology",
       "etf_ticker": "XLK",
-      "price": 166.37,
-      "1d_change_pct": -0.58,
-      "5d_change_pct": 0.99,
+      "price": 165.25,
+      "1d_change_pct": -0.63,
+      "5d_change_pct": -0.94,
       "relative_strength": "Neutral",
-      "momentum_score_100": 52.0,
+      "momentum_score_100": 48.0,
       "flow_direction": "Selective Rotation"
     },
     {
       "sector": "Communication Services",
       "etf_ticker": "XLC",
-      "price": 116.08,
-      "1d_change_pct": -0.79,
-      "5d_change_pct": -0.13,
+      "price": 114.5,
+      "1d_change_pct": -1.31,
+      "5d_change_pct": -1.82,
       "relative_strength": "Bearish Underperformer",
-      "momentum_score_100": 42.0,
+      "momentum_score_100": 35.0,
       "flow_direction": "Outflow"
     },
     {
       "sector": "Financials",
       "etf_ticker": "XLF",
-      "price": 55.9,
-      "1d_change_pct": -0.15,
-      "5d_change_pct": 1.17,
-      "relative_strength": "Bullish",
-      "momentum_score_100": 58.0,
-      "flow_direction": "Institutional Inflow"
-    },
-    {
-      "sector": "Healthcare",
-      "etf_ticker": "XLV",
-      "price": 181.38,
-      "1d_change_pct": 0.02,
-      "5d_change_pct": 1.59,
-      "relative_strength": "Bullish Outperformer",
-      "momentum_score_100": 65.0,
-      "flow_direction": "Institutional Inflow"
-    },
-    {
-      "sector": "Consumer Discretionary",
-      "etf_ticker": "XLY",
-      "price": 118.15,
-      "1d_change_pct": -0.3,
-      "5d_change_pct": 0.06,
+      "price": 55.43,
+      "1d_change_pct": -0.96,
+      "5d_change_pct": -0.16,
       "relative_strength": "Neutral",
       "momentum_score_100": 50.0,
       "flow_direction": "Selective Rotation"
     },
     {
+      "sector": "Healthcare",
+      "etf_ticker": "XLV",
+      "price": 180.7,
+      "1d_change_pct": -0.56,
+      "5d_change_pct": 0.52,
+      "relative_strength": "Bullish",
+      "momentum_score_100": 58.0,
+      "flow_direction": "Institutional Inflow"
+    },
+    {
+      "sector": "Consumer Discretionary",
+      "etf_ticker": "XLY",
+      "price": 117.68,
+      "1d_change_pct": -0.62,
+      "5d_change_pct": -0.6,
+      "relative_strength": "Neutral",
+      "momentum_score_100": 46.0,
+      "flow_direction": "Selective Rotation"
+    },
+    {
       "sector": "Consumer Staples",
       "etf_ticker": "XLP",
-      "price": 89.03,
-      "1d_change_pct": -0.29,
-      "5d_change_pct": 1.22,
-      "relative_strength": "Bullish",
-      "momentum_score_100": 60.0,
-      "flow_direction": "Institutional Inflow"
+      "price": 88.1,
+      "1d_change_pct": -1.28,
+      "5d_change_pct": -0.31,
+      "relative_strength": "Neutral",
+      "momentum_score_100": 45.0,
+      "flow_direction": "Outflow"
     },
     {
       "sector": "Energy",
       "etf_ticker": "XLE",
-      "price": 63.04,
-      "1d_change_pct": 1.19,
-      "5d_change_pct": 2.59,
+      "price": 62.67,
+      "1d_change_pct": -0.7,
+      "5d_change_pct": 1.84,
       "relative_strength": "Bullish Outperformer",
-      "momentum_score_100": 72.0,
+      "momentum_score_100": 65.0,
       "flow_direction": "Institutional Inflow"
     },
     {
       "sector": "Industrials",
       "etf_ticker": "XLI",
-      "price": 168.95,
-      "1d_change_pct": -0.42,
-      "5d_change_pct": 1.51,
-      "relative_strength": "Bullish",
-      "momentum_score_100": 61.0,
-      "flow_direction": "Institutional Inflow"
+      "price": 167.89,
+      "1d_change_pct": -0.73,
+      "5d_change_pct": -0.4,
+      "relative_strength": "Neutral",
+      "momentum_score_100": 47.0,
+      "flow_direction": "Selective Rotation"
     },
     {
       "sector": "Materials",
       "etf_ticker": "XLB",
-      "price": 49.83,
-      "1d_change_pct": -0.07,
-      "5d_change_pct": 1.93,
-      "relative_strength": "Bullish Outperformer",
-      "momentum_score_100": 64.0,
-      "flow_direction": "Institutional Inflow"
+      "price": 49.13,
+      "1d_change_pct": -1.7,
+      "5d_change_pct": -0.37,
+      "relative_strength": "Bearish Underperformer",
+      "momentum_score_100": 38.0,
+      "flow_direction": "Outflow"
     },
     {
       "sector": "Utilities",
       "etf_ticker": "XLU",
-      "price": 43.51,
-      "1d_change_pct": -0.29,
-      "5d_change_pct": 0.96,
-      "relative_strength": "Neutral",
-      "momentum_score_100": 53.0,
-      "flow_direction": "Selective Rotation"
+      "price": 43.0,
+      "1d_change_pct": -1.35,
+      "5d_change_pct": -0.81,
+      "relative_strength": "Bearish Underperformer",
+      "momentum_score_100": 40.0,
+      "flow_direction": "Outflow"
     },
     {
       "sector": "Real Estate",
       "etf_ticker": "XLRE",
-      "price": 44.9,
-      "1d_change_pct": -0.61,
-      "5d_change_pct": 1.5,
-      "relative_strength": "Bullish",
-      "momentum_score_100": 59.0,
-      "flow_direction": "Selective Rotation"
+      "price": 44.29,
+      "1d_change_pct": -1.29,
+      "5d_change_pct": -0.78,
+      "relative_strength": "Bearish Underperformer",
+      "momentum_score_100": 41.0,
+      "flow_direction": "Outflow"
     },
     {
       "sector": "Digital Assets",
       "etf_ticker": "IBIT",
-      "price": 27.08,
-      "1d_change_pct": -1.6,
-      "5d_change_pct": 1.84,
-      "relative_strength": "Bearish Underperformer",
-      "momentum_score_100": 45.0,
-      "flow_direction": "Outflow"
+      "price": 27.3,
+      "1d_change_pct": 0.7,
+      "5d_change_pct": 2.36,
+      "relative_strength": "Bullish Outperformer",
+      "momentum_score_100": 72.0,
+      "flow_direction": "Institutional Inflow"
     }
   ],
   "recommendations": {
     "day_trading": [
       {
+        "ticker": "NEM",
+        "setup_type": "Gap Fade / Mean Reversion",
+        "rationale": "Significant overnight gap down of -5.15% following a prior 1d change of -1.5%, paired with an rvol of 0.54, offering a clean mean-reversion setup toward structural value.",
+        "entry": 99.37,
+        "stop_loss": 97.94,
+        "target_1": 102.23,
+        "target_2": 103.66
+      },
+      {
         "ticker": "COIN",
-        "setup_type": "ATR Mean Reversion Bounce",
-        "rationale": "Prior 1d change of -2.83% and flat overnight gap of -0.02% combined with low RVOL of 0.33 indicates a compressed low-risk entry opportunity near dynamic support.",
-        "entry": 95.28,
-        "stop_loss": 92.86,
-        "target_1": 100.12,
-        "target_2": 102.54
+        "setup_type": "Opening Range Breakout",
+        "rationale": "Overnight gap up of 1.5% attempting to recover from a prior 1d change of -3.22%, supported by moderate rvol of 0.66 for intraday continuation.",
+        "entry": 94.7,
+        "stop_loss": 92.36,
+        "target_1": 99.38,
+        "target_2": 101.72
       },
       {
-        "ticker": "UBER",
-        "setup_type": "Pullback Reversal",
-        "rationale": "Prior session weakness (-2.26%) on subdued relative volume (RVOL 0.41) and flat overnight gap (0.00%) offers an attractive risk-defined setup.",
-        "entry": 59.48,
-        "stop_loss": 58.71,
-        "target_1": 61.02,
-        "target_2": 61.79
-      },
-      {
-        "ticker": "ARM",
-        "setup_type": "Volatility Expansion Reversal",
-        "rationale": "Prior 1d change of -2.85% with thin participation (RVOL 0.24) and 0.0% overnight gap sets up an optimal mean-reversion trade template.",
-        "entry": 181.78,
-        "stop_loss": 177.47,
-        "target_1": 190.4,
-        "target_2": 194.71
+        "ticker": "MSTR",
+        "setup_type": "Momentum Continuation",
+        "rationale": "Strong overnight gap of 2.55% building on a relatively flat prior 1d change of -0.3% and 0.63 rvol, showing strong relative strength inside digital asset proxies.",
+        "entry": 64.01,
+        "stop_loss": 62.19,
+        "target_1": 67.65,
+        "target_2": 69.47
       }
     ],
     "swing_trading": [
       {
-        "ticker": "UBER",
+        "ticker": "PLTR",
         "timeframe": "2 to 6 Weeks",
-        "setup_type": "Support Bounce Swing",
-        "rationale": "Trading near the lower end of its 30d range ($56.13 to $67.09) with suppressed relative volume (RVOL 0.41) after a -2.26% prior day drop.",
-        "entry": 59.48,
-        "stop_loss": 57.16,
-        "target_1": 64.12,
-        "target_2": 66.44,
+        "setup_type": "Breakout Retest",
+        "rationale": "Trading near the upper end of its 30d range (168.29 - 216.18) with a strong prior 1d gain of 2.11% and elevated rvol of 1.15, signaling strong institutional sponsorship.",
+        "entry": 212.92,
+        "stop_loss": 202.66,
+        "target_1": 233.44,
+        "target_2": 243.7,
         "risk_reward_ratio": "2.0:1 to 3.0:1"
       },
       {
-        "ticker": "ARM",
+        "ticker": "META",
         "timeframe": "2 to 6 Weeks",
-        "setup_type": "Trend Continuation Pullback",
-        "rationale": "Located between 30d low of $148.69 and high of $199.69, pulling back -2.85% on light relative volume (RVOL 0.24) creating a high-reward swing entry.",
-        "entry": 181.78,
-        "stop_loss": 168.84,
-        "target_1": 207.66,
-        "target_2": 220.6,
+        "setup_type": "Pullback Support",
+        "rationale": "Healthy pullback within a 30d range of 621.33 to 744.64 following a prior 1d change of -2.34% and 0.77 rvol, offering an attractive risk-reward entry near moving average support.",
+        "entry": 704.99,
+        "stop_loss": 676.57,
+        "target_1": 761.83,
+        "target_2": 790.25,
         "risk_reward_ratio": "2.0:1 to 3.0:1"
       },
       {
-        "ticker": "CEG",
+        "ticker": "VST",
         "timeframe": "2 to 6 Weeks",
-        "setup_type": "Momentum Consolidation",
-        "rationale": "Showing relative strength with a +1.78% prior day move near its 30d high of $283.53 on low volume (RVOL 0.38), primed for a structural breakout.",
-        "entry": 279.96,
-        "stop_loss": 267.04,
-        "target_1": 305.8,
-        "target_2": 318.72,
+        "setup_type": "Consolidation Breakout",
+        "rationale": "Consolidating nicely near its 30d high of 151.73 (low 130.5) with a minor prior 1d drop of -2.95% on 0.67 rvol, setting up for a resumption of the primary uptrend.",
+        "entry": 142.48,
+        "stop_loss": 135.13,
+        "target_1": 157.18,
+        "target_2": 164.53,
         "risk_reward_ratio": "2.0:1 to 3.0:1"
       }
     ],
@@ -197,24 +197,24 @@
       {
         "ticker": "HD",
         "timeframe": "3 to 5+ Years",
-        "rationale": "Trading just 1.91% above its 30d low of $323.23, providing an exceptional long-term value accumulation zone backed by an undisputed retail infrastructure moat.",
-        "current_price": 329.41,
+        "rationale": "Trading just 0.39% above its 30d low of 323.23 (30d high 363.36), offering an exceptional value entry backed by an unassailable economic moat in home improvement retail.",
+        "current_price": 324.49,
         "30d_low": 323.23,
         "30d_high": 363.36
       },
       {
         "ticker": "PG",
         "timeframe": "3 to 5+ Years",
-        "rationale": "Consolidating near value at 2.99% above its 30d low of $169.69, offering defensive earnings durability and unmatched consumer staples pricing power.",
-        "current_price": 174.76,
+        "rationale": "Trading 2.45% above its 30d low of 169.69 (30d high 178.24), presenting a classic consumer defensive value accumulation zone with strong pricing power and dividend consistency.",
+        "current_price": 173.85,
         "30d_low": 169.69,
         "30d_high": 178.24
       },
       {
         "ticker": "LLY",
         "timeframe": "3 to 5+ Years",
-        "rationale": "Pullback places price only 4.80% above its 30d low of $1285.35, presenting a prime long-term entry into a dominant pharmaceutical and healthcare innovation leader.",
-        "current_price": 1347.07,
+        "rationale": "Attractive pullback resting 4.19% above its 30d low of 1285.35 (30d high 1451.26), providing a high-conviction entry into a market leader with unprecedented secular healthcare demand.",
+        "current_price": 1339.25,
         "30d_low": 1285.35,
         "30d_high": 1451.26
       }
